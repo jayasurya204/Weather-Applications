@@ -1,0 +1,124 @@
+body{
+  margin: 0%;
+  padding: 0%;
+  background-color: rgb(90, 90, 90);
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container{
+  background-color: white;
+  width: 350px;
+  padding: 20px;
+  border-radius: 8px;
+}
+.input-container{
+  display: flex;
+  width:  100%;
+  align-items: center;
+  border:  2px  solid blue;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.city-input{
+  flex: 1;
+  height: 30px;
+  border: none;
+  font-size: 16px;
+  outline: none;
+  padding: 10px;
+}
+.search-icon{
+  padding: 8px;
+  cursor: pointer;
+}
+
+.Temp , .location , .country{
+  margin-top: 5px;
+  font-size: 30px;
+  text-transform: uppercase;
+  justify-content: center
+}
+.img-report {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+  border: none;
+}
+.location{
+  color: rgb(255, 212, 69);
+  font-weight: 400;
+  font-size: 35px;
+}
+.country{
+   color: rgb(0, 0, 0);
+  font-weight: 500;
+  font-size: 18px;
+}
+.Detial{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.coord{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.coord div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+.coord div span{
+  font-size: 15px;
+}
+.humidity-percent ,
+.cord div span:nth-child(2){
+  font-size: 18px;
+  font-weight: bold;
+  padding-top: 5px;
+}
+.data-container{
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+.elemnent{
+  text-align: center;
+}
+.text{
+  font-size: medium;
+  font-weight:500;
+  color: #888;
+}
+.copyright{
+  text-align: center ;
+  text-transform: capitalize;
+  color: #888;
+
+}
+.copyright span{
+  color: #000000;
+}
+.loading-message,
+.error-message,
+.city-not-found{
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-top: 1rem;
+  font-weight: 500;
+  font-size: 20px;
+  color: rgb(177, 177, 177);
+ 
+
+}
